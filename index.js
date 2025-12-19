@@ -13,7 +13,7 @@ const app = express();
 const PORT = 3000;
 
 // Middleware para leer JSON
-app.use(bodyParser.json());
+app.use(express.json());
 
 // ------------------------------
 // Datos en memoria (simulación BD)
