@@ -1,0 +1,53 @@
+DOCUMENTACIÓN API – PROYECTO PGS PLUS
+Optimización del tiempo en toma de pedidos – Panadería
+Evidencia: GA7-220501096-AA5-EV03
+
+====================================
+1. REGISTRO DE PRODUCTOS
+====================================
+Endpoint: POST /productos
+URL: http://localhost:3000/productos
+Descripción:
+Permite registrar los productos que ofrece la panadería.
+
+Parámetros (JSON):
+- nombre: nombre del producto
+- precio: valor del producto
+- categoria: tipo de producto
+
+====================================
+2. CONSULTA DE PRODUCTOS
+====================================
+Endpoint: GET /productos
+URL: http://localhost:3000/productos
+Descripción:
+Permite consultar la lista de productos registrados.
+
+====================================
+3. REGISTRO DE PEDIDOS
+====================================
+Endpoint: POST /pedidos
+URL: http://localhost:3000/pedidos
+Descripción:
+Permite registrar pedidos de clientes para optimizar la toma de pedidos.
+
+Parámetros (JSON):
+- cliente: nombre del cliente
+- producto: nombre del producto
+- cantidad: cantidad solicitada
+
+====================================
+4. CONSULTA DE PEDIDOS
+====================================
+Endpoint: GET /pedidos
+URL: http://localhost:3000/pedidos
+Descripción:
+Permite consultar todos los pedidos registrados.
+
+====================================
+5. ACTUALIZACIÓN DE ESTADO DE PEDIDO
+====================================
+Endpoint: PUT /pedidos/:id
+URL: http://localhost:3000/pedidos/{id}
+Descripción:
+Permite actualizar el estado de un pedido (Pendiente, En preparación, Entregado).
